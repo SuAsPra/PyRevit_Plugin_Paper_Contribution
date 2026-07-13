@@ -255,4 +255,4 @@ MIT License
 
 # Author
 
-Developed using Python and the Autodesk Revit API with pyRevit.
+Paper not published yet. Developed using Python and the Autodesk Revit API with pyRevit.
